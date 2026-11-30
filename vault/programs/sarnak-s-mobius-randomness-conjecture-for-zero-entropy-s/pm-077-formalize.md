@@ -6,7 +6,7 @@ title: "Formalize Sarnak's Mobius randomness conjecture for zero-entropy systems
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/sarnak-s-mobius-randomness-conjecture-for-zero-entropy-s/#step-pm-077-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Sarnak'
 ### Unlocks
 
 - [[programs/sarnak-s-mobius-randomness-conjecture-for-zero-entropy-s/pm-077-frontier|Map barriers, subcases & attack frontier for Sarnak's Mobius randomness conjecture for zero-entropy systems]]
+- [[programs/sarnak-s-mobius-randomness-conjecture-for-zero-entropy-s/frt_5f4774964be0|Push the frontier: Sarnak's Mobius randomness conjecture for zero-entropy systems]]
 
 <!-- agihome:end -->
 

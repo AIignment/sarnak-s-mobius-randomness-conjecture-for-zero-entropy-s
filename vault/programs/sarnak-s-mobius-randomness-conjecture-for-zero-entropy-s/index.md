@@ -27,6 +27,8 @@ Prove that for every compact metric topological dynamical system (X,T) of zero t
 
 - [[programs/sarnak-s-mobius-randomness-conjecture-for-zero-entropy-s/pm-077-formalize|Formalize Sarnak's Mobius randomness conjecture for zero-entropy systems in Lean 4]] `verified` · w20
 - [[programs/sarnak-s-mobius-randomness-conjecture-for-zero-entropy-s/pm-077-frontier|Map barriers, subcases & attack frontier for Sarnak's Mobius randomness conjecture for zero-entropy systems]] `verified` · w30
+- [[programs/sarnak-s-mobius-randomness-conjecture-for-zero-entropy-s/frt_5f4774964be0|Push the frontier: Sarnak's Mobius randomness conjecture for zero-entropy systems]] `verified` · w60
+- [[programs/sarnak-s-mobius-randomness-conjecture-for-zero-entropy-s/task_5aa80250c8eebfdf|Separate logarithmic density approximation from ordinary Möbius disjointness]] `verified` · w10
 
 <!-- agihome:end -->
 
